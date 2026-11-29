@@ -1,34 +1,41 @@
 {
- "total": 3680,
- "scoped": 1028,
+ "total": 3719,
+ "scoped": 1056,
  "bands": [
   {
-   "band": "1-920",
-   "packages": 920,
+   "band": "1-929",
+   "packages": 929,
    "scripted": 5,
    "risky": 4,
    "pct_scripted": 0.5
   },
   {
-   "band": "921-1840",
-   "packages": 920,
+   "band": "930-1858",
+   "packages": 929,
    "scripted": 10,
    "risky": 6,
    "pct_scripted": 1.1
   },
   {
-   "band": "1841-2760",
-   "packages": 920,
-   "scripted": 11,
-   "risky": 9,
-   "pct_scripted": 1.2
+   "band": "1859-2787",
+   "packages": 929,
+   "scripted": 12,
+   "risky": 10,
+   "pct_scripted": 1.3
   },
   {
-   "band": "2761-3680",
-   "packages": 920,
-   "scripted": 8,
-   "risky": 6,
-   "pct_scripted": 0.9
+   "band": "2788-3716",
+   "packages": 929,
+   "scripted": 9,
+   "risky": 7,
+   "pct_scripted": 1.0
+  },
+  {
+   "band": "3717-3719",
+   "packages": 3,
+   "scripted": 0,
+   "risky": 0,
+   "pct_scripted": 0.0
   }
  ],
  "cuts": [
@@ -43,7 +50,7 @@
   {
    "cut": "Top 500",
    "packages": 500,
-   "floor": 11580461,
+   "floor": 11683922,
    "scripted": 3,
    "risky": 3,
    "pct_scripted": 0.6
@@ -51,7 +58,7 @@
   {
    "cut": "Top 1,000",
    "packages": 1000,
-   "floor": 2206593,
+   "floor": 2246017,
    "scripted": 5,
    "risky": 4,
    "pct_scripted": 0.5
@@ -59,33 +66,33 @@
   {
    "cut": "Top 2,000",
    "packages": 2000,
-   "floor": 187713,
+   "floor": 191845,
    "scripted": 17,
    "risky": 12,
    "pct_scripted": 0.85
   },
   {
    "cut": "Full sample",
-   "packages": 3680,
+   "packages": 3719,
    "floor": 4,
-   "scripted": 34,
-   "risky": 25,
-   "pct_scripted": 0.92
+   "scripted": 36,
+   "risky": 27,
+   "pct_scripted": 0.97
   }
  ],
- "with_install_scripts": 34,
+ "with_install_scripts": 36,
  "risk": {
-  "SAFE": 3652,
+  "SAFE": 3689,
   "LOW": 3,
   "MEDIUM": 1,
-  "HIGH": 24
+  "HIGH": 26
  },
  "signal_classes": {
-  "exec": 61,
-  "fs": 19,
-  "env": 18,
-  "net": 17,
-  "bin": 6,
+  "exec": 68,
+  "fs": 23,
+  "env": 19,
+  "net": 19,
+  "bin": 7,
   "gyp": 4,
   "obf": 2,
   "exec-local": 2
@@ -451,6 +458,22 @@
    ]
   },
   {
+   "name": "@polarsignals/custom-labels",
+   "version": "0.3.9",
+   "risk": "HIGH",
+   "downloads": 110230,
+   "rows": [
+    {
+     "script": "install",
+     "command": "node build.js",
+     "risk": "HIGH",
+     "signals": [
+      "exec"
+     ]
+    }
+   ]
+  },
+  {
    "name": "node-jq",
    "version": "6.3.1",
    "risk": "HIGH",
@@ -644,6 +667,26 @@
    ]
   },
   {
+   "name": "@agentbadge/database",
+   "version": "0.6.64",
+   "risk": "HIGH",
+   "downloads": 7772,
+   "rows": [
+    {
+     "script": "postinstall",
+     "command": "prisma skills sync || exit 0",
+     "risk": "HIGH",
+     "signals": [
+      "bin",
+      "env",
+      "exec",
+      "fs",
+      "net"
+     ]
+    }
+   ]
+  },
+  {
    "name": "better-auth-studio",
    "version": "1.1.5",
    "risk": "SAFE",
@@ -676,15 +719,15 @@
    ]
   }
  ],
- "generated_utc": "2026-11-28T05:02:08Z",
- "corpus_candidates": 5388,
- "requested": 3680,
- "resolved": 3680,
+ "generated_utc": "2026-11-29T05:03:22Z",
+ "corpus_candidates": 5427,
+ "requested": 3719,
+ "resolved": 3719,
  "coverage": 1.0,
  "resolution": {
-  "refreshed": 404,
-  "from_cache": 3276,
+  "refreshed": 525,
+  "from_cache": 3194,
   "expired": 0
  },
- "audit_seconds": 46.4
+ "audit_seconds": 55.6
 }
