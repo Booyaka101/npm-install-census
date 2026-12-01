@@ -89,7 +89,7 @@
  },
  "signal_classes": {
   "exec": 68,
-  "fs": 23,
+  "fs": 24,
   "env": 19,
   "net": 19,
   "bin": 7,
@@ -305,7 +305,7 @@
   },
   {
    "name": "stream-chat",
-   "version": "10.2.0",
+   "version": "10.3.1",
    "risk": "SAFE",
    "downloads": 496189,
    "rows": [
@@ -493,7 +493,7 @@
   },
   {
    "name": "@lightdash/cli",
-   "version": "3.378.0",
+   "version": "3.476.0",
    "risk": "HIGH",
    "downloads": 96801,
    "rows": [
@@ -631,7 +631,7 @@
   },
   {
    "name": "qdd-framework",
-   "version": "2.9.11",
+   "version": "2.10.0",
    "risk": "HIGH",
    "downloads": 15396,
    "rows": [
@@ -719,15 +719,15 @@
    ]
   }
  ],
- "generated_utc": "2026-11-30T05:03:07Z",
+ "generated_utc": "2026-12-01T05:02:59Z",
  "corpus_candidates": 5427,
  "requested": 3719,
  "resolved": 3719,
  "coverage": 1.0,
  "resolution": {
-  "refreshed": 556,
-  "from_cache": 3163,
+  "refreshed": 700,
+  "from_cache": 3019,
   "expired": 0
  },
- "audit_seconds": 61.9
+ "audit_seconds": 43.0
 }
