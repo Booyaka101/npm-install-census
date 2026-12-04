@@ -82,10 +82,11 @@
  ],
  "with_install_scripts": 36,
  "risk": {
-  "SAFE": 3689,
+  "SAFE": 3688,
   "LOW": 3,
   "MEDIUM": 1,
-  "HIGH": 26
+  "HIGH": 26,
+  "ERROR": 1
  },
  "signal_classes": {
   "exec": 68,
@@ -319,7 +320,7 @@
   },
   {
    "name": "@azure/msal-node-extensions",
-   "version": "5.6.3",
+   "version": "5.6.4",
    "risk": "SAFE",
    "downloads": 391268,
    "rows": [
@@ -719,15 +720,15 @@
    ]
   }
  ],
- "generated_utc": "2026-12-03T05:02:44Z",
+ "generated_utc": "2026-12-04T05:02:57Z",
  "corpus_candidates": 5427,
  "requested": 3719,
  "resolved": 3719,
  "coverage": 1.0,
  "resolution": {
-  "refreshed": 700,
-  "from_cache": 3019,
+  "refreshed": 477,
+  "from_cache": 3242,
   "expired": 0
  },
- "audit_seconds": 37.4
+ "audit_seconds": 62.0
 }
