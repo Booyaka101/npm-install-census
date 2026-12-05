@@ -139,7 +139,7 @@
   },
   {
    "name": "workerd",
-   "version": "1.20261127.1",
+   "version": "1.20261203.1",
    "risk": "HIGH",
    "downloads": 18988497,
    "rows": [
@@ -720,15 +720,15 @@
    ]
   }
  ],
- "generated_utc": "2026-12-04T05:02:57Z",
+ "generated_utc": "2026-12-05T05:02:32Z",
  "corpus_candidates": 5427,
  "requested": 3719,
  "resolved": 3719,
  "coverage": 1.0,
  "resolution": {
-  "refreshed": 477,
-  "from_cache": 3242,
+  "refreshed": 623,
+  "from_cache": 3096,
   "expired": 0
  },
- "audit_seconds": 62.0
+ "audit_seconds": 49.4
 }
