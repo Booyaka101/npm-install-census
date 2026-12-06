@@ -1,38 +1,38 @@
 {
- "total": 3719,
- "scoped": 1056,
+ "total": 3750,
+ "scoped": 1079,
  "bands": [
   {
-   "band": "1-929",
-   "packages": 929,
-   "scripted": 5,
-   "risky": 4,
-   "pct_scripted": 0.5
+   "band": "1-937",
+   "packages": 937,
+   "scripted": 4,
+   "risky": 3,
+   "pct_scripted": 0.4
   },
   {
-   "band": "930-1858",
-   "packages": 929,
-   "scripted": 10,
-   "risky": 6,
-   "pct_scripted": 1.1
+   "band": "938-1874",
+   "packages": 937,
+   "scripted": 11,
+   "risky": 7,
+   "pct_scripted": 1.2
   },
   {
-   "band": "1859-2787",
-   "packages": 929,
-   "scripted": 12,
-   "risky": 10,
-   "pct_scripted": 1.3
+   "band": "1875-2811",
+   "packages": 937,
+   "scripted": 13,
+   "risky": 11,
+   "pct_scripted": 1.4
   },
   {
-   "band": "2788-3716",
-   "packages": 929,
+   "band": "2812-3748",
+   "packages": 937,
    "scripted": 9,
    "risky": 7,
    "pct_scripted": 1.0
   },
   {
-   "band": "3717-3719",
-   "packages": 3,
+   "band": "3749-3750",
+   "packages": 2,
    "scripted": 0,
    "risky": 0,
    "pct_scripted": 0.0
@@ -50,49 +50,49 @@
   {
    "cut": "Top 500",
    "packages": 500,
-   "floor": 11683922,
-   "scripted": 3,
-   "risky": 3,
-   "pct_scripted": 0.6
+   "floor": 11822688,
+   "scripted": 2,
+   "risky": 2,
+   "pct_scripted": 0.4
   },
   {
    "cut": "Top 1,000",
    "packages": 1000,
-   "floor": 2246017,
-   "scripted": 5,
-   "risky": 4,
-   "pct_scripted": 0.5
+   "floor": 2287069,
+   "scripted": 4,
+   "risky": 3,
+   "pct_scripted": 0.4
   },
   {
    "cut": "Top 2,000",
    "packages": 2000,
-   "floor": 191845,
-   "scripted": 17,
-   "risky": 12,
-   "pct_scripted": 0.85
+   "floor": 195526,
+   "scripted": 18,
+   "risky": 13,
+   "pct_scripted": 0.9
   },
   {
    "cut": "Full sample",
-   "packages": 3719,
+   "packages": 3750,
    "floor": 4,
-   "scripted": 36,
-   "risky": 27,
-   "pct_scripted": 0.97
+   "scripted": 37,
+   "risky": 28,
+   "pct_scripted": 0.99
   }
  ],
- "with_install_scripts": 36,
+ "with_install_scripts": 37,
  "risk": {
-  "SAFE": 3688,
+  "SAFE": 3718,
   "LOW": 3,
   "MEDIUM": 1,
-  "HIGH": 26,
+  "HIGH": 27,
   "ERROR": 1
  },
  "signal_classes": {
-  "exec": 68,
-  "fs": 24,
-  "env": 19,
-  "net": 19,
+  "exec": 69,
+  "fs": 25,
+  "net": 20,
+  "env": 18,
   "bin": 7,
   "gyp": 4,
   "obf": 2,
@@ -108,25 +108,6 @@
     {
      "script": "postinstall",
      "command": "node install.js",
-     "risk": "HIGH",
-     "signals": [
-      "env",
-      "exec",
-      "fs",
-      "net"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "@sentry/cli",
-   "version": "3.8.2",
-   "risk": "HIGH",
-   "downloads": 23636768,
-   "rows": [
-    {
-     "script": "postinstall",
-     "command": "node ./scripts/install.js",
      "risk": "HIGH",
      "signals": [
       "env",
@@ -206,7 +187,7 @@
   },
   {
    "name": "node",
-   "version": "27.0.0-alpha.0.2.0",
+   "version": "26.14.0",
    "risk": "SAFE",
    "downloads": 1396315,
    "rows": [
@@ -256,7 +237,7 @@
   },
   {
    "name": "oracledb",
-   "version": "26.0.0",
+   "version": "26.1.0",
    "risk": "HIGH",
    "downloads": 806345,
    "rows": [
@@ -352,6 +333,23 @@
    ]
   },
   {
+   "name": "multiline-ts",
+   "version": "4.0.1",
+   "risk": "HIGH",
+   "downloads": 268967,
+   "rows": [
+    {
+     "script": "preinstall",
+     "command": "npx only-allow pnpm",
+     "risk": "HIGH",
+     "signals": [
+      "exec",
+      "net"
+     ]
+    }
+   ]
+  },
+  {
    "name": "tree-sitter-css",
    "version": "0.25.0",
    "risk": "HIGH",
@@ -383,6 +381,24 @@
       "env",
       "exec",
       "exec-local",
+      "fs",
+      "net"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "@stripe/cli",
+   "version": "1.56.0",
+   "risk": "HIGH",
+   "downloads": 196409,
+   "rows": [
+    {
+     "script": "postinstall",
+     "command": "node scripts/postinstall.js",
+     "risk": "HIGH",
+     "signals": [
+      "exec",
       "fs",
       "net"
      ]
@@ -720,15 +736,15 @@
    ]
   }
  ],
- "generated_utc": "2026-12-05T05:02:32Z",
- "corpus_candidates": 5427,
- "requested": 3719,
- "resolved": 3719,
+ "generated_utc": "2026-12-06T05:03:06Z",
+ "corpus_candidates": 5458,
+ "requested": 3750,
+ "resolved": 3750,
  "coverage": 1.0,
  "resolution": {
-  "refreshed": 623,
-  "from_cache": 3096,
+  "refreshed": 685,
+  "from_cache": 3065,
   "expired": 0
  },
- "audit_seconds": 49.4
+ "audit_seconds": 32.9
 }

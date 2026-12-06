@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T05:02:08Z",
- "candidates": 5427,
+ "generated": "2026-12-06T05:02:18Z",
+ "candidates": 5458,
  "method": "npm search keyword sweep nominates; npm downloads API ranks by real weekly downloads",
  "packages": [
   {
@@ -570,6 +570,10 @@
   {
    "name": "is-async-function",
    "downloads": 73195055
+  },
+  {
+   "name": "oxc-resolver",
+   "downloads": 70925818
   },
   {
    "name": "mimic-response",
@@ -2324,6 +2328,10 @@
    "downloads": 9341221
   },
   {
+   "name": "@apollo/client",
+   "downloads": 9246845
+  },
+  {
    "name": "adjust-sourcemap-loader",
    "downloads": 9209234
   },
@@ -3092,6 +3100,10 @@
    "downloads": 4397917
   },
   {
+   "name": "@rc-component/async-validator",
+   "downloads": 4360947
+  },
+  {
    "name": "cache-manager",
    "downloads": 4357281
   },
@@ -3582,6 +3594,10 @@
   {
    "name": "import-without-cache",
    "downloads": 3008938
+  },
+  {
+   "name": "@modelcontextprotocol/server-pdf",
+   "downloads": 2994495
   },
   {
    "name": "@xstate/react",
@@ -4256,6 +4272,10 @@
    "downloads": 1810357
   },
   {
+   "name": "@opentelemetry/browser-api",
+   "downloads": 1804699
+  },
+  {
    "name": "event-source-polyfill",
    "downloads": 1803066
   },
@@ -4606,6 +4626,10 @@
   {
    "name": "eslint-config-flat-gitignore",
    "downloads": 1424458
+  },
+  {
+   "name": "@config-plugins/react-native-webrtc",
+   "downloads": 1417309
   },
   {
    "name": "vfile-matter",
@@ -5522,6 +5546,10 @@
   {
    "name": "react-window-infinite-loader",
    "downloads": 799899
+  },
+  {
+   "name": "deepl-node",
+   "downloads": 793412
   },
   {
    "name": "@ckeditor/ckeditor5-markdown-gfm",
@@ -6996,6 +7024,10 @@
    "downloads": 343782
   },
   {
+   "name": "@swagger-api/apidom-parser-adapter-json-schema-yaml-2020-12",
+   "downloads": 343396
+  },
+  {
    "name": "github-markdown-css",
    "downloads": 343302
   },
@@ -7412,8 +7444,16 @@
    "downloads": 269492
   },
   {
+   "name": "multiline-ts",
+   "downloads": 268967
+  },
+  {
    "name": "@middy/http-router",
    "downloads": 268458
+  },
+  {
+   "name": "@odata/parser",
+   "downloads": 268449
   },
   {
    "name": "package-config",
@@ -7946,6 +7986,10 @@
   {
    "name": "@metamask/multichain-api-client",
    "downloads": 196922
+  },
+  {
+   "name": "@stripe/cli",
+   "downloads": 196409
   },
   {
    "name": "@size-limit/esbuild",
@@ -9288,6 +9332,10 @@
    "downloads": 101478
   },
   {
+   "name": "@envelop/response-cache-redis",
+   "downloads": 101004
+  },
+  {
    "name": "babel-plugin-jsx-remove-data-test-id",
    "downloads": 100959
   },
@@ -9486,6 +9534,10 @@
   {
    "name": "@neondatabase/auth-ui",
    "downloads": 92612
+  },
+  {
+   "name": "@unplugin-pwa/vite",
+   "downloads": 92597
   },
   {
    "name": "vue-recaptcha",
@@ -10024,6 +10076,10 @@
    "downloads": 68388
   },
   {
+   "name": "vite-plugin-stylex",
+   "downloads": 68364
+  },
+  {
    "name": "stream-cache",
    "downloads": 68316
   },
@@ -10222,6 +10278,10 @@
   {
    "name": "@oracle/langchain-oracledb",
    "downloads": 61024
+  },
+  {
+   "name": "@pandacss/compiler-linux-arm64-gnu",
+   "downloads": 61017
   },
   {
    "name": "react-native-turbo-image",
@@ -10494,6 +10554,10 @@
   {
    "name": "electron-updater-yaml",
    "downloads": 54498
+  },
+  {
+   "name": "@ryyppy/rescript-promise",
+   "downloads": 54131
   },
   {
    "name": "@vxna/mini-html-webpack-template",
@@ -10850,6 +10914,10 @@
   {
    "name": "broadcastchannel-polyfill",
    "downloads": 45328
+  },
+  {
+   "name": "svg-bbox-polyfill",
+   "downloads": 45160
   },
   {
    "name": "google-closure-compiler-windows",
@@ -11736,6 +11804,10 @@
    "downloads": 24828
   },
   {
+   "name": "markdown-to-markdown-sanitizer",
+   "downloads": 24762
+  },
+  {
    "name": "@mobilewright/test",
    "downloads": 24669
   },
@@ -11924,6 +11996,10 @@
    "downloads": 21979
   },
   {
+   "name": "@swc-next/parser-binding-win32-x64-msvc",
+   "downloads": 21946
+  },
+  {
    "name": "swc-plugin-import-meta-env",
    "downloads": 21864
   },
@@ -12070,6 +12146,10 @@
   {
    "name": "raml-json-validation",
    "downloads": 19628
+  },
+  {
+   "name": "@redocly/framework-asyncapi-sdk",
+   "downloads": 19577
   },
   {
    "name": "koa-websocket",
@@ -12316,6 +12396,10 @@
    "downloads": 16004
   },
   {
+   "name": "lite-template",
+   "downloads": 15849
+  },
+  {
    "name": "bare-system-logger",
    "downloads": 15822
   },
@@ -12440,6 +12524,10 @@
    "downloads": 14281
   },
   {
+   "name": "@hediet/typed-json-rpc-websocket",
+   "downloads": 14239
+  },
+  {
    "name": "@exodus/ethersproject-logger",
    "downloads": 14167
   },
@@ -12462,6 +12550,10 @@
   {
    "name": "next-superjson-plugin",
    "downloads": 14017
+  },
+  {
+   "name": "@swc-next/parser-binding-darwin-x64",
+   "downloads": 14002
   },
   {
    "name": "@vouchington/phone-validation",
@@ -12792,6 +12884,10 @@
    "downloads": 10568
   },
   {
+   "name": "@constructive-io/sdk",
+   "downloads": 10536
+  },
+  {
    "name": "ton-crypto-primitives",
    "downloads": 10468
   },
@@ -12848,6 +12944,10 @@
    "downloads": 10143
   },
   {
+   "name": "jest-yaml-transform",
+   "downloads": 10131
+  },
+  {
    "name": "esbuild-decorators",
    "downloads": 10126
   },
@@ -12898,6 +12998,10 @@
   {
    "name": "@mastra/auth-clerk",
    "downloads": 9678
+  },
+  {
+   "name": "@agent-infra/logger",
+   "downloads": 9642
   },
   {
    "name": "@fungi.computer/cloudflare-worker-bundler",
@@ -14056,6 +14160,10 @@
    "downloads": 2461
   },
   {
+   "name": "@ndla/util",
+   "downloads": 2448
+  },
+  {
    "name": "grunt-util-property",
    "downloads": 2445
   },
@@ -14074,6 +14182,10 @@
   {
    "name": "parser",
    "downloads": 2406
+  },
+  {
+   "name": "@slackwater/database",
+   "downloads": 2403
   },
   {
    "name": "validation-utils",
@@ -14308,6 +14420,10 @@
    "downloads": 1605
   },
   {
+   "name": "@algorithm.ts/queue",
+   "downloads": 1604
+  },
+  {
    "name": "gatsby-transformer-csv",
    "downloads": 1597
   },
@@ -14422,6 +14538,10 @@
   {
    "name": "java-util",
    "downloads": 1240
+  },
+  {
+   "name": "@kokuin/crypto",
+   "downloads": 1222
   },
   {
    "name": "orchid-orm-schema-to-zod",
@@ -14633,6 +14753,10 @@
   },
   {
    "name": "swc-jest",
+   "downloads": 699
+  },
+  {
+   "name": "@cordisjs/plugin-database",
    "downloads": 699
   },
   {
