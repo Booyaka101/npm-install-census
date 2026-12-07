@@ -315,7 +315,7 @@
   },
   {
    "name": "redis-memory-server",
-   "version": "0.17.2",
+   "version": "0.18.1",
    "risk": "HIGH",
    "downloads": 297209,
    "rows": [
@@ -685,7 +685,7 @@
   },
   {
    "name": "@agentbadge/database",
-   "version": "0.6.64",
+   "version": "0.7.9",
    "risk": "HIGH",
    "downloads": 7772,
    "rows": [
@@ -736,15 +736,15 @@
    ]
   }
  ],
- "generated_utc": "2026-12-06T05:03:06Z",
+ "generated_utc": "2026-12-07T05:02:10Z",
  "corpus_candidates": 5458,
  "requested": 3750,
  "resolved": 3750,
  "coverage": 1.0,
  "resolution": {
-  "refreshed": 685,
-  "from_cache": 3065,
+  "refreshed": 233,
+  "from_cache": 3517,
   "expired": 0
  },
- "audit_seconds": 32.9
+ "audit_seconds": 35.6
 }
