@@ -187,7 +187,7 @@
   },
   {
    "name": "node",
-   "version": "26.14.0",
+   "version": "27.0.0-alpha.0.3.0",
    "risk": "SAFE",
    "downloads": 1396315,
    "rows": [
@@ -389,7 +389,7 @@
   },
   {
    "name": "@stripe/cli",
-   "version": "1.56.0",
+   "version": "1.56.3",
    "risk": "HIGH",
    "downloads": 196409,
    "rows": [
@@ -736,15 +736,15 @@
    ]
   }
  ],
- "generated_utc": "2026-12-11T05:03:01Z",
+ "generated_utc": "2026-12-12T05:03:01Z",
  "corpus_candidates": 5458,
  "requested": 3750,
  "resolved": 3750,
  "coverage": 1.0,
  "resolution": {
-  "refreshed": 418,
-  "from_cache": 3332,
+  "refreshed": 480,
+  "from_cache": 3270,
   "expired": 0
  },
- "audit_seconds": 59.0
+ "audit_seconds": 57.7
 }
