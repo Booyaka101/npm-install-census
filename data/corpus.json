@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T05:02:18Z",
- "candidates": 5458,
+ "generated": "2026-12-13T05:02:21Z",
+ "candidates": 5518,
  "method": "npm search keyword sweep nominates; npm downloads API ranks by real weekly downloads",
  "packages": [
   {
@@ -1644,6 +1644,10 @@
    "downloads": 17093994
   },
   {
+   "name": "@graphql-tools/executor-common",
+   "downloads": 17005034
+  },
+  {
    "name": "homedir-polyfill",
    "downloads": 16922532
   },
@@ -1658,6 +1662,10 @@
   {
    "name": "css-declaration-sorter",
    "downloads": 16370749
+  },
+  {
+   "name": "@graphql-tools/batch-execute",
+   "downloads": 16297900
   },
   {
    "name": "http-deceiver",
@@ -1706,6 +1714,10 @@
   {
    "name": "url-template",
    "downloads": 15589243
+  },
+  {
+   "name": "@graphql-tools/executor-http",
+   "downloads": 15578892
   },
   {
    "name": "postcss-safe-parser",
@@ -2152,6 +2164,10 @@
    "downloads": 10578251
   },
   {
+   "name": "@next/safe-image-optimization",
+   "downloads": 10487087
+  },
+  {
    "name": "roarr",
    "downloads": 10467141
   },
@@ -2428,6 +2444,10 @@
    "downloads": 8566598
   },
   {
+   "name": "@next/safe-image-optimization-linux-x64-gnu",
+   "downloads": 8562986
+  },
+  {
    "name": "async-sema",
    "downloads": 8551915
   },
@@ -2650,6 +2670,10 @@
   {
    "name": "flow-parser",
    "downloads": 6631202
+  },
+  {
+   "name": "@turbo/linux-arm64",
+   "downloads": 6614247
   },
   {
    "name": "postcss-values-parser",
@@ -4140,6 +4164,10 @@
    "downloads": 2054922
   },
   {
+   "name": "@cloudflare/runtime-types",
+   "downloads": 2053215
+  },
+  {
    "name": "null-loader",
    "downloads": 2043130
   },
@@ -5204,8 +5232,16 @@
    "downloads": 963853
   },
   {
+   "name": "@nuxt/nitro-v3-server",
+   "downloads": 963695
+  },
+  {
    "name": "doiuse",
    "downloads": 960261
+  },
+  {
+   "name": "@allurereport/plugin-server-reload",
+   "downloads": 955679
   },
   {
    "name": "@storybook/vue3-vite",
@@ -5230,6 +5266,10 @@
   {
    "name": "react-json-tree",
    "downloads": 931770
+  },
+  {
+   "name": "@oh-my-pi/omptype",
+   "downloads": 930173
   },
   {
    "name": "cli-progress-footer",
@@ -5588,6 +5628,10 @@
    "downloads": 775103
   },
   {
+   "name": "@tslab/typescript-for-tslab",
+   "downloads": 772042
+  },
+  {
    "name": "continuable-cache",
    "downloads": 770910
   },
@@ -5674,6 +5718,10 @@
   {
    "name": "commitlint",
    "downloads": 731267
+  },
+  {
+   "name": "@graphql-tools/batch-delegate",
+   "downloads": 730942
   },
   {
    "name": "quote-stream",
@@ -5926,6 +5974,10 @@
   {
    "name": "untruncate-json",
    "downloads": 627208
+  },
+  {
+   "name": "@graphql-tools/stitch",
+   "downloads": 627025
   },
   {
    "name": "relay-compiler",
@@ -6676,6 +6728,10 @@
    "downloads": 419696
   },
   {
+   "name": "proto-parser",
+   "downloads": 419200
+  },
+  {
    "name": "@pandacss/config",
    "downloads": 418387
   },
@@ -6900,6 +6956,10 @@
    "downloads": 372579
   },
   {
+   "name": "@byted-supabase/cli",
+   "downloads": 372538
+  },
+  {
    "name": "@astrojs/runtime",
    "downloads": 372334
   },
@@ -6940,6 +7000,10 @@
    "downloads": 364202
   },
   {
+   "name": "@graphql-mesh/utils",
+   "downloads": 364078
+  },
+  {
    "name": "fwd-stream",
    "downloads": 362326
   },
@@ -6952,12 +7016,24 @@
    "downloads": 361964
   },
   {
+   "name": "@graphql-mesh/types",
+   "downloads": 361075
+  },
+  {
    "name": "graphql-middleware",
    "downloads": 360135
   },
   {
+   "name": "@alchemy.run/prisma",
+   "downloads": 359679
+  },
+  {
    "name": "sqs-producer",
    "downloads": 359510
+  },
+  {
+   "name": "eslint-plugin-rxjs-angular",
+   "downloads": 356721
   },
   {
    "name": "yaml-js",
@@ -7160,6 +7236,10 @@
    "downloads": 323980
   },
   {
+   "name": "@graphql-tools/stitching-directives",
+   "downloads": 323384
+  },
+  {
    "name": "@renovatebot/base-image",
    "downloads": 323010
   },
@@ -7244,6 +7324,10 @@
    "downloads": 312655
   },
   {
+   "name": "@graphql-mesh/cross-helpers",
+   "downloads": 310397
+  },
+  {
    "name": "express-async-handler",
    "downloads": 309586
   },
@@ -7302,6 +7386,10 @@
   {
    "name": "stream-via",
    "downloads": 296737
+  },
+  {
+   "name": "@graphql-tools/federation",
+   "downloads": 296483
   },
   {
    "name": "@polkadot/util-crypto",
@@ -7432,6 +7520,10 @@
    "downloads": 271190
   },
   {
+   "name": "@graphql-mesh/transport-common",
+   "downloads": 270444
+  },
+  {
    "name": "remark-lint-no-literal-urls",
    "downloads": 270312
   },
@@ -7470,6 +7562,10 @@
   {
    "name": "inline-css",
    "downloads": 267196
+  },
+  {
+   "name": "@eloqnt/swc-plugin-extractor",
+   "downloads": 267179
   },
   {
    "name": "remark-lint-ordered-list-marker-style",
@@ -7748,6 +7844,10 @@
    "downloads": 228365
   },
   {
+   "name": "@types/webpack-hot-middleware",
+   "downloads": 228297
+  },
+  {
    "name": "@apollographql/graphql-language-service-interface",
    "downloads": 227822
   },
@@ -7828,8 +7928,16 @@
    "downloads": 218197
   },
   {
+   "name": "@graphql-mesh/fusion-runtime",
+   "downloads": 217966
+  },
+  {
    "name": "uri-template-lite",
    "downloads": 217819
+  },
+  {
+   "name": "markdown-it-highlightjs",
+   "downloads": 217339
   },
   {
    "name": "world-countries",
@@ -7846,6 +7954,10 @@
   {
    "name": "metro-hermes-compiler",
    "downloads": 216377
+  },
+  {
+   "name": "@types/css",
+   "downloads": 216154
   },
   {
    "name": "@devframes/vite",
@@ -8200,6 +8312,10 @@
    "downloads": 175564
   },
   {
+   "name": "websql",
+   "downloads": 175469
+  },
+  {
    "name": "markdown-to-txt",
    "downloads": 174892
   },
@@ -8222,6 +8338,10 @@
   {
    "name": "angular-draggable-droppable",
    "downloads": 172866
+  },
+  {
+   "name": "@embroider/vite",
+   "downloads": 172797
   },
   {
    "name": "angular-ui-bootstrap",
@@ -8388,6 +8508,10 @@
    "downloads": 159016
   },
   {
+   "name": "@lucide/angular",
+   "downloads": 158582
+  },
+  {
    "name": "@microsoft/m365agentstoolkit-cli",
    "downloads": 158227
   },
@@ -8450,6 +8574,10 @@
   {
    "name": "csv-write-stream",
    "downloads": 152561
+  },
+  {
+   "name": "@graphql-mesh/transport-ws",
+   "downloads": 152511
   },
   {
    "name": "esbuild-plugin-svgr",
@@ -8892,6 +9020,10 @@
    "downloads": 121926
   },
   {
+   "name": "@clerc/parser",
+   "downloads": 121690
+  },
+  {
    "name": "vue-codemirror",
    "downloads": 121501
   },
@@ -9194,6 +9326,10 @@
   {
    "name": "path-webpack",
    "downloads": 107308
+  },
+  {
+   "name": "@json-render/vue",
+   "downloads": 107062
   },
   {
    "name": "@progress/kendo-angular-l10n",
@@ -9580,6 +9716,10 @@
    "downloads": 89697
   },
   {
+   "name": "metascraper-date",
+   "downloads": 89414
+  },
+  {
    "name": "json-api-serializer",
    "downloads": 89253
   },
@@ -9594,6 +9734,10 @@
   {
    "name": "@heliofi/deposit-react",
    "downloads": 88485
+  },
+  {
+   "name": "@cubejs-backend/server",
+   "downloads": 88482
   },
   {
    "name": "vite-plugin-enter-dev",
@@ -9932,6 +10076,10 @@
    "downloads": 73829
   },
   {
+   "name": "signal-promise",
+   "downloads": 73736
+  },
+  {
    "name": "queue-cb",
    "downloads": 73651
   },
@@ -9954,6 +10102,10 @@
   {
    "name": "svelte-loader",
    "downloads": 73171
+  },
+  {
+   "name": "@wordpress/theme-build-tools",
+   "downloads": 72243
   },
   {
    "name": "dequeue",
@@ -10148,6 +10300,10 @@
    "downloads": 66653
   },
   {
+   "name": "@metamask/eslint-config",
+   "downloads": 66425
+  },
+  {
    "name": "requestidlecallback-polyfill",
    "downloads": 66202
   },
@@ -10198,6 +10354,10 @@
   {
    "name": "sequelize-auto",
    "downloads": 64276
+  },
+  {
+   "name": "@graphql-markdown/core",
+   "downloads": 64050
   },
   {
    "name": "rollup-plugin-esbuild-minify",
@@ -10472,6 +10632,10 @@
    "downloads": 56102
   },
   {
+   "name": "image-to-pdf",
+   "downloads": 56050
+  },
+  {
    "name": "async.util.once",
    "downloads": 56010
   },
@@ -10510,6 +10674,10 @@
   {
    "name": "vite-express",
    "downloads": 55559
+  },
+  {
+   "name": "@solidgate/client-sdk-loader",
+   "downloads": 55497
   },
   {
    "name": "@rescript/runtime",
@@ -10772,6 +10940,10 @@
    "downloads": 49022
   },
   {
+   "name": "rollup-plugin-summary",
+   "downloads": 48962
+  },
+  {
    "name": "is-image",
    "downloads": 48914
   },
@@ -10934,6 +11106,10 @@
   {
    "name": "superwstest",
    "downloads": 45028
+  },
+  {
+   "name": "vue-test-utils-compat",
+   "downloads": 44894
   },
   {
    "name": "markdown-it-for-inline",
@@ -11596,6 +11772,10 @@
    "downloads": 28972
   },
   {
+   "name": "@servicenow/sdk-build-plugins",
+   "downloads": 28947
+  },
+  {
    "name": "@bemi-io/drizzle",
    "downloads": 28904
   },
@@ -11768,6 +11948,10 @@
    "downloads": 25783
   },
   {
+   "name": "use-async-queue",
+   "downloads": 25765
+  },
+  {
    "name": "@stacksjs/database",
    "downloads": 25750
   },
@@ -11906,6 +12090,10 @@
   {
    "name": "decap-cms-ui-auth",
    "downloads": 23228
+  },
+  {
+   "name": "@transcend-io/logger",
+   "downloads": 23155
   },
   {
    "name": "@rnx-kit/metro-serializer-esbuild",
@@ -12248,6 +12436,10 @@
    "downloads": 18253
   },
   {
+   "name": "node-events-async",
+   "downloads": 18189
+  },
+  {
    "name": "@smartesting/flaky-test-detector",
    "downloads": 18183
   },
@@ -12384,6 +12576,10 @@
    "downloads": 16190
   },
   {
+   "name": "@lodestar/logger",
+   "downloads": 16148
+  },
+  {
    "name": "beaver-logger",
    "downloads": 16137
   },
@@ -12422,6 +12618,10 @@
   {
    "name": "node-test-parser",
    "downloads": 15627
+  },
+  {
+   "name": "@uipath/test-manager-tool",
+   "downloads": 15515
   },
   {
    "name": "qdd-framework",
@@ -12598,6 +12798,10 @@
   {
    "name": "@astryxdesign/build",
    "downloads": 13386
+  },
+  {
+   "name": "@shopify/async-swc-plugin",
+   "downloads": 13333
   },
   {
    "name": "@napi-rs/image-linux-arm64-gnu",
@@ -13232,6 +13436,10 @@
    "downloads": 8276
   },
   {
+   "name": "@swc-next/parser-binding-linux-arm64-musl",
+   "downloads": 8257
+  },
+  {
    "name": "@vuepress/bundler-rspack",
    "downloads": 8209
   },
@@ -13250,6 +13458,14 @@
   {
    "name": "@trufflesuite/eth-sig-util",
    "downloads": 8123
+  },
+  {
+   "name": "@swc-next/parser-binding-linux-ppc64-gnu",
+   "downloads": 8091
+  },
+  {
+   "name": "@swc-next/parser-binding-linux-riscv64-gnu",
+   "downloads": 8069
   },
   {
    "name": "@mikro-orm/pglite",
@@ -13456,6 +13672,10 @@
    "downloads": 6426
   },
   {
+   "name": "@bringweb3/chrome-extension-kit",
+   "downloads": 6425
+  },
+  {
    "name": "hapi-plugin-websocket",
    "downloads": 6414
   },
@@ -13570,6 +13790,10 @@
   {
    "name": "@mikro-orm/oracledb",
    "downloads": 5700
+  },
+  {
+   "name": "@memberjunction/queue",
+   "downloads": 5688
   },
   {
    "name": "@types/async-csv",
@@ -14112,6 +14336,14 @@
    "downloads": 2784
   },
   {
+   "name": "universal-crypto-wallet",
+   "downloads": 2760
+  },
+  {
+   "name": "crypto-io-wallet",
+   "downloads": 2751
+  },
+  {
    "name": "mercurius-validation",
    "downloads": 2745
   },
@@ -14240,6 +14472,10 @@
    "downloads": 2123
   },
   {
+   "name": "@casual-simulation/aux-websocket",
+   "downloads": 2121
+  },
+  {
    "name": "@guren/orm",
    "downloads": 2115
   },
@@ -14273,6 +14509,10 @@
   },
   {
    "name": "websocket-heartbeat-js",
+   "downloads": 2046
+  },
+  {
+   "name": "@cobol-ts/yaml-jsyaml",
    "downloads": 2046
   },
   {

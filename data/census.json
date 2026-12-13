@@ -1,37 +1,37 @@
 {
- "total": 3750,
- "scoped": 1079,
+ "total": 3810,
+ "scoped": 1126,
  "bands": [
   {
-   "band": "1-937",
-   "packages": 937,
+   "band": "1-952",
+   "packages": 952,
    "scripted": 4,
    "risky": 3,
    "pct_scripted": 0.4
   },
   {
-   "band": "938-1874",
-   "packages": 937,
+   "band": "953-1904",
+   "packages": 952,
    "scripted": 11,
    "risky": 7,
    "pct_scripted": 1.2
   },
   {
-   "band": "1875-2811",
-   "packages": 937,
+   "band": "1905-2856",
+   "packages": 952,
    "scripted": 13,
    "risky": 11,
    "pct_scripted": 1.4
   },
   {
-   "band": "2812-3748",
-   "packages": 937,
+   "band": "2857-3808",
+   "packages": 952,
    "scripted": 9,
    "risky": 7,
-   "pct_scripted": 1.0
+   "pct_scripted": 0.9
   },
   {
-   "band": "3749-3750",
+   "band": "3809-3810",
    "packages": 2,
    "scripted": 0,
    "risky": 0,
@@ -50,7 +50,7 @@
   {
    "cut": "Top 500",
    "packages": 500,
-   "floor": 11822688,
+   "floor": 11991530,
    "scripted": 2,
    "risky": 2,
    "pct_scripted": 0.4
@@ -58,7 +58,7 @@
   {
    "cut": "Top 1,000",
    "packages": 1000,
-   "floor": 2287069,
+   "floor": 2308452,
    "scripted": 4,
    "risky": 3,
    "pct_scripted": 0.4
@@ -66,23 +66,23 @@
   {
    "cut": "Top 2,000",
    "packages": 2000,
-   "floor": 195526,
-   "scripted": 18,
-   "risky": 13,
-   "pct_scripted": 0.9
+   "floor": 210753,
+   "scripted": 17,
+   "risky": 12,
+   "pct_scripted": 0.85
   },
   {
    "cut": "Full sample",
-   "packages": 3750,
+   "packages": 3810,
    "floor": 4,
    "scripted": 37,
    "risky": 28,
-   "pct_scripted": 0.99
+   "pct_scripted": 0.97
   }
  ],
  "with_install_scripts": 37,
  "risk": {
-  "SAFE": 3718,
+  "SAFE": 3778,
   "LOW": 3,
   "MEDIUM": 1,
   "HIGH": 27,
@@ -120,7 +120,7 @@
   },
   {
    "name": "workerd",
-   "version": "1.20261203.1",
+   "version": "1.20261210.1",
    "risk": "HIGH",
    "downloads": 18988497,
    "rows": [
@@ -173,7 +173,7 @@
   },
   {
    "name": "mongodb-memory-server",
-   "version": "11.4.0",
+   "version": "12.0.0",
    "risk": "SAFE",
    "downloads": 2084289,
    "rows": [
@@ -736,15 +736,15 @@
    ]
   }
  ],
- "generated_utc": "2026-12-12T05:03:01Z",
- "corpus_candidates": 5458,
- "requested": 3750,
- "resolved": 3750,
+ "generated_utc": "2026-12-13T05:03:37Z",
+ "corpus_candidates": 5518,
+ "requested": 3810,
+ "resolved": 3810,
  "coverage": 1.0,
  "resolution": {
-  "refreshed": 480,
-  "from_cache": 3270,
+  "refreshed": 699,
+  "from_cache": 3111,
   "expired": 0
  },
- "audit_seconds": 57.7
+ "audit_seconds": 54.2
 }
