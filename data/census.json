@@ -287,7 +287,7 @@
   },
   {
    "name": "stream-chat",
-   "version": "10.6.0",
+   "version": "10.7.0",
    "risk": "SAFE",
    "downloads": 496189,
    "rows": [
@@ -736,15 +736,15 @@
    ]
   }
  ],
- "generated_utc": "2026-12-18T05:01:42Z",
+ "generated_utc": "2026-12-19T05:02:05Z",
  "corpus_candidates": 5518,
  "requested": 3810,
  "resolved": 3810,
  "coverage": 1.0,
  "resolution": {
-  "refreshed": 265,
-  "from_cache": 3545,
+  "refreshed": 584,
+  "from_cache": 3226,
   "expired": 0
  },
- "audit_seconds": 30.4
+ "audit_seconds": 55.4
 }
