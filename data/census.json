@@ -1,38 +1,38 @@
 {
- "total": 3810,
- "scoped": 1126,
+ "total": 3839,
+ "scoped": 1149,
  "bands": [
   {
-   "band": "1-952",
-   "packages": 952,
+   "band": "1-959",
+   "packages": 959,
    "scripted": 4,
    "risky": 3,
    "pct_scripted": 0.4
   },
   {
-   "band": "953-1904",
-   "packages": 952,
+   "band": "960-1918",
+   "packages": 959,
    "scripted": 11,
    "risky": 7,
-   "pct_scripted": 1.2
+   "pct_scripted": 1.1
   },
   {
-   "band": "1905-2856",
-   "packages": 952,
+   "band": "1919-2877",
+   "packages": 959,
    "scripted": 13,
    "risky": 11,
    "pct_scripted": 1.4
   },
   {
-   "band": "2857-3808",
-   "packages": 952,
+   "band": "2878-3836",
+   "packages": 959,
    "scripted": 9,
    "risky": 7,
    "pct_scripted": 0.9
   },
   {
-   "band": "3809-3810",
-   "packages": 2,
+   "band": "3837-3839",
+   "packages": 3,
    "scripted": 0,
    "risky": 0,
    "pct_scripted": 0.0
@@ -50,7 +50,7 @@
   {
    "cut": "Top 500",
    "packages": 500,
-   "floor": 11991530,
+   "floor": 11999803,
    "scripted": 2,
    "risky": 2,
    "pct_scripted": 0.4
@@ -58,7 +58,7 @@
   {
    "cut": "Top 1,000",
    "packages": 1000,
-   "floor": 2308452,
+   "floor": 2345915,
    "scripted": 4,
    "risky": 3,
    "pct_scripted": 0.4
@@ -66,23 +66,23 @@
   {
    "cut": "Top 2,000",
    "packages": 2000,
-   "floor": 210753,
+   "floor": 214015,
    "scripted": 17,
    "risky": 12,
    "pct_scripted": 0.85
   },
   {
    "cut": "Full sample",
-   "packages": 3810,
+   "packages": 3839,
    "floor": 4,
    "scripted": 37,
    "risky": 28,
-   "pct_scripted": 0.97
+   "pct_scripted": 0.96
   }
  ],
  "with_install_scripts": 37,
  "risk": {
-  "SAFE": 3778,
+  "SAFE": 3807,
   "LOW": 3,
   "MEDIUM": 1,
   "HIGH": 27,
@@ -301,7 +301,7 @@
   },
   {
    "name": "@azure/msal-node-extensions",
-   "version": "5.6.4",
+   "version": "5.6.5",
    "risk": "SAFE",
    "downloads": 391268,
    "rows": [
@@ -736,15 +736,15 @@
    ]
   }
  ],
- "generated_utc": "2026-12-19T05:02:05Z",
- "corpus_candidates": 5518,
- "requested": 3810,
- "resolved": 3810,
+ "generated_utc": "2026-12-20T05:03:28Z",
+ "corpus_candidates": 5547,
+ "requested": 3839,
+ "resolved": 3839,
  "coverage": 1.0,
  "resolution": {
-  "refreshed": 584,
-  "from_cache": 3226,
+  "refreshed": 699,
+  "from_cache": 3140,
   "expired": 0
  },
- "audit_seconds": 55.4
+ "audit_seconds": 60.3
 }

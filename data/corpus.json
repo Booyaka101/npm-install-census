@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T05:02:21Z",
- "candidates": 5518,
+ "generated": "2026-12-20T05:02:03Z",
+ "candidates": 5547,
  "method": "npm search keyword sweep nominates; npm downloads API ranks by real weekly downloads",
  "packages": [
   {
@@ -786,6 +786,10 @@
   {
    "name": "formdata-polyfill",
    "downloads": 52334689
+  },
+  {
+   "name": "@doubao-dev/cli",
+   "downloads": 52103175
   },
   {
    "name": "css.escape",
@@ -1936,6 +1940,10 @@
    "downloads": 12749015
   },
   {
+   "name": "@react-native/asset-utils",
+   "downloads": 12717631
+  },
+  {
    "name": "esbuild-register",
    "downloads": 12707989
   },
@@ -2876,6 +2884,10 @@
    "downloads": 5509382
   },
   {
+   "name": "@next/safe-image-optimization-linux-x64-musl",
+   "downloads": 5491359
+  },
+  {
    "name": "please-upgrade-node",
    "downloads": 5488496
   },
@@ -3556,6 +3568,10 @@
    "downloads": 3189520
   },
   {
+   "name": "toml-eslint-parser",
+   "downloads": 3173794
+  },
+  {
    "name": "@stoplight/better-ajv-errors",
    "downloads": 3160807
   },
@@ -3712,6 +3728,10 @@
    "downloads": 2789649
   },
   {
+   "name": "fumadocs-ui",
+   "downloads": 2787399
+  },
+  {
    "name": "cache-content-type",
    "downloads": 2787052
   },
@@ -3726,6 +3746,10 @@
   {
    "name": "@typescript/typescript6",
    "downloads": 2770664
+  },
+  {
+   "name": "@opentelemetry/api-config",
+   "downloads": 2770413
   },
   {
    "name": "vite-plugin-dynamic-import",
@@ -4370,6 +4394,10 @@
   {
    "name": "@formatjs/ts-transformer",
    "downloads": 1734859
+  },
+  {
+   "name": "@processon/mcp-server-processon-node",
+   "downloads": 1726594
   },
   {
    "name": "image-meta",
@@ -8436,6 +8464,10 @@
    "downloads": 164707
   },
   {
+   "name": "@wecom/cli",
+   "downloads": 164435
+  },
+  {
    "name": "markdown-exit",
    "downloads": 164003
   },
@@ -8674,6 +8706,10 @@
   {
    "name": "@langchain/pinecone",
    "downloads": 146522
+  },
+  {
+   "name": "@budibase/server",
+   "downloads": 145459
   },
   {
    "name": "vscode-ws-jsonrpc",
@@ -9218,6 +9254,10 @@
   {
    "name": "remark-lint-no-file-name-mixed-case",
    "downloads": 112558
+  },
+  {
+   "name": "@unplugin-pwa/core",
+   "downloads": 112410
   },
   {
    "name": "local-web-server",
@@ -11660,6 +11700,10 @@
    "downloads": 31780
   },
   {
+   "name": "@christiangalsterer/pg-promise-prometheus-exporter",
+   "downloads": 31658
+  },
+  {
    "name": "npm-package-json-lint-config-default",
    "downloads": 31616
   },
@@ -12596,8 +12640,20 @@
    "downloads": 15849
   },
   {
+   "name": "@swc-next/parser-binding-linux-s390x-gnu",
+   "downloads": 15837
+  },
+  {
    "name": "bare-system-logger",
    "downloads": 15822
+  },
+  {
+   "name": "@swc-next/parser-binding-win32-arm64-msvc",
+   "downloads": 15788
+  },
+  {
+   "name": "@swc-next/parser-binding-win32-ia32-msvc",
+   "downloads": 15752
   },
   {
    "name": "fast-sass-loader",
@@ -12688,6 +12744,10 @@
    "downloads": 14875
   },
   {
+   "name": "@swc-next/parser-binding-linux-arm-gnueabihf",
+   "downloads": 14724
+  },
+  {
    "name": "grid-template-parser",
    "downloads": 14678
   },
@@ -12714,6 +12774,10 @@
   {
    "name": "vite-plugin-swc-transform",
    "downloads": 14379
+  },
+  {
+   "name": "@promptdriven/runtime-client",
+   "downloads": 14355
   },
   {
    "name": "polymer-build",
@@ -12854,6 +12918,10 @@
   {
    "name": "eyedropper-polyfill",
    "downloads": 12719
+  },
+  {
+   "name": "@nginstack/web-framework",
+   "downloads": 12585
   },
   {
    "name": "text-loader",
@@ -13460,6 +13528,10 @@
    "downloads": 8123
   },
   {
+   "name": "instant-yaml",
+   "downloads": 8100
+  },
+  {
    "name": "@swc-next/parser-binding-linux-ppc64-gnu",
    "downloads": 8091
   },
@@ -13498,6 +13570,10 @@
   {
    "name": "@doeixd/csv-utils",
    "downloads": 7722
+  },
+  {
+   "name": "@angarika/websocket",
+   "downloads": 7721
   },
   {
    "name": "@pikku/better-auth",
@@ -13616,6 +13692,10 @@
    "downloads": 6818
   },
   {
+   "name": "@types/react-json-to-csv",
+   "downloads": 6813
+  },
+  {
    "name": "markdown-diff",
    "downloads": 6769
   },
@@ -13704,6 +13784,10 @@
    "downloads": 6303
   },
   {
+   "name": "@fragno-dev/auth",
+   "downloads": 6299
+  },
+  {
    "name": "@spinajs/validation",
    "downloads": 6271
   },
@@ -13722,6 +13806,10 @@
   {
    "name": "mobx-logger",
    "downloads": 6225
+  },
+  {
+   "name": "@velocitycareerlabs/csv-parser",
+   "downloads": 6215
   },
   {
    "name": "knex-tiny-logger",
@@ -14240,6 +14328,10 @@
    "downloads": 3307
   },
   {
+   "name": "oxen-queue",
+   "downloads": 3303
+  },
+  {
    "name": "node-csv",
    "downloads": 3291
   },
@@ -14294,6 +14386,10 @@
   {
    "name": "@as-pect/csv-reporter",
    "downloads": 3104
+  },
+  {
+   "name": "build-ts",
+   "downloads": 3101
   },
   {
    "name": "@rnw-community/nestjs-webpack-swc",
@@ -14468,6 +14564,10 @@
    "downloads": 2162
   },
   {
+   "name": "@aomex/websocket",
+   "downloads": 2155
+  },
+  {
    "name": "to-csv",
    "downloads": 2123
   },
@@ -14572,6 +14672,10 @@
    "downloads": 1936
   },
   {
+   "name": "@next2d/render-queue",
+   "downloads": 1930
+  },
+  {
    "name": "graphql-date-scalars",
    "downloads": 1908
   },
@@ -14582,6 +14686,10 @@
   {
    "name": "oc-template-react",
    "downloads": 1890
+  },
+  {
+   "name": "@matechs/orm",
+   "downloads": 1889
   },
   {
    "name": "crypto-conditions",
@@ -14630,6 +14738,10 @@
   {
    "name": "csv-array",
    "downloads": 1764
+  },
+  {
+   "name": "crypto-bot-sniper",
+   "downloads": 1719
   },
   {
    "name": "orchid-orm-test-factory",
@@ -14953,6 +15065,10 @@
   },
   {
    "name": "@molecule/api-database",
+   "downloads": 851
+  },
+  {
+   "name": "@axiosleo/orm-mysql",
    "downloads": 851
   },
   {
