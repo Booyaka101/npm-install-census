@@ -321,7 +321,7 @@ def _block(text: str, name: str, body: str) -> str:
 
 def _cuts_table(summary: dict) -> str:
     lines = [
-        "| Sample | Download floor | Run an install script | HIGH risk |",
+        "| Sample | Download floor | Run an install script | HIGH or MEDIUM |",
         "|---|---|---|---|",
     ]
     for c in summary.get("cuts", []):

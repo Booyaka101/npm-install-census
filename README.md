@@ -19,7 +19,7 @@ Every number here is produced by [npm-script-lens](https://github.com/Booyaka101
 Install scripts are rare, and they are roughly as rare at the top of the ecosystem as in the middle:
 
 <!-- auto:cuts -->
-| Sample | Download floor | Run an install script | HIGH risk |
+| Sample | Download floor | Run an install script | HIGH or MEDIUM |
 |---|---|---|---|
 | Top 100 | 101.9M/week | 1 (1.00%) | 1 |
 | Top 500 | 12.0M/week | 2 (0.40%) | 2 |
