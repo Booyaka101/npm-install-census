@@ -13,7 +13,7 @@
    "band": "960-1918",
    "packages": 959,
    "scripted": 11,
-   "risky": 7,
+   "risky": 6,
    "pct_scripted": 1.1
   },
   {
@@ -68,7 +68,7 @@
    "packages": 2000,
    "floor": 214015,
    "scripted": 17,
-   "risky": 12,
+   "risky": 11,
    "pct_scripted": 0.85
   },
   {
@@ -76,27 +76,27 @@
    "packages": 3839,
    "floor": 4,
    "scripted": 37,
-   "risky": 28,
+   "risky": 27,
    "pct_scripted": 0.96
   }
  ],
  "with_install_scripts": 37,
  "risk": {
-  "SAFE": 3807,
+  "SAFE": 3808,
   "LOW": 3,
   "MEDIUM": 1,
-  "HIGH": 27,
+  "HIGH": 26,
   "ERROR": 1
  },
  "signal_classes": {
   "exec": 69,
-  "fs": 25,
+  "fs": 24,
   "net": 20,
-  "env": 18,
+  "env": 17,
   "bin": 7,
   "gyp": 4,
-  "obf": 2,
-  "exec-local": 2
+  "exec-local": 2,
+  "obf": 1
  },
  "scripted": [
   {
@@ -238,16 +238,14 @@
   {
    "name": "oracledb",
    "version": "26.1.0",
-   "risk": "HIGH",
+   "risk": "SAFE",
    "downloads": 806345,
    "rows": [
     {
      "script": "install",
      "command": "node package/install.js",
-     "risk": "HIGH",
-     "signals": [
-      "obf"
-     ]
+     "risk": "SAFE",
+     "signals": []
     }
    ]
   },
@@ -728,7 +726,6 @@
      "command": "node ./addGitHook",
      "risk": "HIGH",
      "signals": [
-      "env",
       "exec",
       "fs"
      ]
@@ -736,15 +733,15 @@
    ]
   }
  ],
- "generated_utc": "2026-12-22T10:58:35Z",
+ "generated_utc": "2026-12-22T11:18:33Z",
  "corpus_candidates": 5547,
  "requested": 3839,
  "resolved": 3839,
  "coverage": 1.0,
  "resolution": {
-  "refreshed": 175,
-  "from_cache": 3664,
+  "refreshed": 3,
+  "from_cache": 3836,
   "expired": 0
  },
- "audit_seconds": 69.6
+ "audit_seconds": 38.8
 }

@@ -5,7 +5,7 @@
 npm v12 flipped install scripts off by default. You now approve them one by one via `allowScripts`. Nobody had published what that approval queue actually looks like across the ecosystem, so this measures it, daily.
 
 <!-- auto:headline -->
-> **37 of 3,839** packages in the current sample run an install script. **27** score HIGH. The most-installed one is `esbuild` at 255.5M downloads a week.
+> **37 of 3,839** packages in the current sample run an install script. **26** score HIGH. The most-installed one is `esbuild` at 255.5M downloads a week.
 >
 > <sub>Rebuilt 2026-12-22.</sub>
 <!-- /auto:headline -->
@@ -24,8 +24,8 @@ Install scripts are rare, and they are roughly as rare at the top of the ecosyst
 | Top 100 | 101.9M/week | 1 (1.00%) | 1 |
 | Top 500 | 12.0M/week | 2 (0.40%) | 2 |
 | Top 1,000 | 2.3M/week | 4 (0.40%) | 3 |
-| Top 2,000 | 214.0K/week | 17 (0.85%) | 12 |
-| Full sample (3,839) | 4/week | 37 (0.96%) | 28 |
+| Top 2,000 | 214.0K/week | 17 (0.85%) | 11 |
+| Full sample (3,839) | 4/week | 37 (0.96%) | 27 |
 <!-- /auto:cuts -->
 
 That flatness is the result. There is no long tail where install scripts suddenly proliferate, and no clean gradient by popularity. It sits near 1% wherever you cut it.
@@ -47,7 +47,7 @@ These are the packages npm v12 will actually ask you about, ordered by weekly do
 | `node` | 1.4M | preinstall | `node installArchSpecificPackage` | SAFE | none |
 | `tree-sitter-json` | 1.1M | install | `node-gyp-build` | HIGH | bin, env, exec |
 | `tree-sitter-cli` | 839.0K | install | `node install.js` | MEDIUM | env, fs, net |
-| `oracledb` | 806.3K | install | `node package/install.js` | HIGH | obf |
+| `oracledb` | 806.3K | install | `node package/install.js` | SAFE | none |
 | `@pulumi/docker-build` | 806.2K | install | `node scripts/install-pulumi-plugin.js resource docker-build…` | HIGH | exec |
 | `tree-sitter-typescript` | 750.2K | install | `node-gyp-build` | HIGH | bin, env, exec |
 | `stream-chat` | 496.2K | postinstall | `node -e "require('fs').existsSync('scripts/install-husky.mj…` | SAFE | none |
@@ -76,13 +76,13 @@ These are the packages npm v12 will actually ask you about, ordered by weekly do
 | `@meteorjs/swc-core` | 8.0K | postinstall | `node install.js` | HIGH | env, exec, fs |
 | `@agentbadge/database` | 7.8K | postinstall | `prisma skills sync \|\| exit 0` | HIGH | bin, env, exec, fs, net |
 | `better-auth-studio` | 6.3K | postinstall | `node scripts/postinstall.js` | SAFE | none |
-| `@qooxdoo/framework` | 4.1K | preinstall | `node ./addGitHook` | HIGH | env, exec, fs |
+| `@qooxdoo/framework` | 4.1K | preinstall | `node ./addGitHook` | HIGH | exec, fs |
 <!-- /auto:queue -->
 
 **None of this is an accusation.** Every one of these is a well-known package doing something legitimate: fetching a prebuilt binary, or building a native addon. The point is that these are the ones you are now being asked to approve, and "what does it actually do" is a question you have to answer per package. That is what the capability signals are for.
 
 <!-- auto:mix -->
-Scripted does not mean risky. Of the 37 scripted packages, 27 HIGH, 1 MEDIUM, 3 LOW, 6 SAFE. Across the whole sample the signal classes break down as: `exec` 69, `fs` 25, `net` 20, `env` 18, `bin` 7, `gyp` 4, `obf` 2, `exec-local` 2.
+Scripted does not mean risky. Of the 37 scripted packages, 26 HIGH, 1 MEDIUM, 3 LOW, 7 SAFE. Across the whole sample the signal classes break down as: `exec` 69, `fs` 24, `net` 20, `env` 17, `bin` 7, `gyp` 4, `exec-local` 2, `obf` 1.
 <!-- /auto:mix -->
 
 Three worth singling out, further down the list:
