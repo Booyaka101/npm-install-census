@@ -1,0 +1,66 @@
+{
+  "title": "npm-install-census",
+  "repo_slug": "npm-install-census",
+  "category": "SECURITY / CENSUS",
+  "meta_right": "DAILY · PYTHON + NODE · MIT",
+  "tagline": "Daily census of npm install scripts, powered by npm-script-lens against a ranked sample.",
+  "schematic": "radar",
+  "status": "ok",
+  "metrics": [
+    ["SAMPLE SIZE", "3,839 packages"],
+    ["WITH SCRIPTS", "37 (0.96%)"],
+    ["HIGH RISK", "26 flagged"],
+    ["COVERAGE FLOOR", ">= 95% (100% now)"]
+  ],
+  "buttons": [
+    {"label": "LIVE DASHBOARD", "primary": true},
+    {"label": "RAW CENSUS JSON", "primary": false},
+    {"label": "NPM-SCRIPT-LENS", "primary": false}
+  ],
+  "pipeline": [
+    {
+      "title": "Nominate",
+      "lines": ["tools/pool.py", "~50 search keywords"]
+    },
+    {
+      "title": "Rank",
+      "lines": ["tools/rank.py", "downloads.json cache"]
+    },
+    {
+      "title": "Resolve",
+      "lines": ["tools/census.py", ">= 95% floor guard"]
+    },
+    {
+      "title": "Audit",
+      "lines": ["npm-script-lens", "--json --no-trust"],
+      "accent": true
+    },
+    {
+      "title": "Publish",
+      "lines": ["tools/site.py", "Pages + census.json"]
+    }
+  ],
+  "telemetry_chart": {
+    "subtitle": "SIGNAL HITS · 3,839 PKGS · 2026-12-22",
+    "rows": [
+      {"label": "exec capability", "pct": 1.0, "value": "69 hits", "tone": "accent"},
+      {"label": "fs capability", "pct": 0.35, "value": "24 hits", "tone": "neutral"},
+      {"label": "net capability", "pct": 0.29, "value": "20 hits", "tone": "accent"},
+      {"label": "env capability", "pct": 0.25, "value": "17 hits", "tone": "neutral"}
+    ]
+  },
+  "demo": {
+    "title": "npm-install-census · sh",
+    "lines": [
+      {"kind": "cmd", "text": "python tools/census.py"},
+      {"kind": "dim", "text": "resolving 3839 packages to their current latest..."},
+      {"kind": "ok", "text": "lockfile: 3839/3839 packages (100.0%) [3 refreshed, 3836 cached, 0 expired]"},
+      {"kind": "accent", "text": "with_install_scripts: 37  HIGH: 26  MEDIUM: 1  LOW: 3  SAFE: 3808"},
+      {"kind": "out", "text": "audit took 39s for 3839 packages"},
+      {"kind": "cmd", "text": "python tools/site.py"}
+    ]
+  },
+  "telemetry": {
+    "github_release": true
+  }
+}
