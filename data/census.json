@@ -155,7 +155,7 @@
   },
   {
    "name": "bufferutil",
-   "version": "4.2.0",
+   "version": "4.3.0",
    "risk": "HIGH",
    "downloads": 6816139,
    "rows": [
@@ -733,15 +733,15 @@
    ]
   }
  ],
- "generated_utc": "2026-12-22T11:18:33Z",
+ "generated_utc": "2026-12-23T05:02:07Z",
  "corpus_candidates": 5547,
  "requested": 3839,
  "resolved": 3839,
  "coverage": 1.0,
  "resolution": {
-  "refreshed": 3,
-  "from_cache": 3836,
+  "refreshed": 337,
+  "from_cache": 3502,
   "expired": 0
  },
- "audit_seconds": 38.8
+ "audit_seconds": 33.9
 }
