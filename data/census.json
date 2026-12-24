@@ -82,11 +82,11 @@
  ],
  "with_install_scripts": 37,
  "risk": {
-  "SAFE": 3808,
+  "SAFE": 3807,
   "LOW": 3,
   "MEDIUM": 1,
   "HIGH": 26,
-  "ERROR": 1
+  "ERROR": 2
  },
  "signal_classes": {
   "exec": 69,
@@ -187,7 +187,7 @@
   },
   {
    "name": "node",
-   "version": "27.0.0-alpha.0.4.0",
+   "version": "27.0.0-alpha.0.5.0",
    "risk": "SAFE",
    "downloads": 1396315,
    "rows": [
@@ -733,15 +733,15 @@
    ]
   }
  ],
- "generated_utc": "2026-12-23T05:02:07Z",
+ "generated_utc": "2026-12-24T05:02:24Z",
  "corpus_candidates": 5547,
  "requested": 3839,
  "resolved": 3839,
  "coverage": 1.0,
  "resolution": {
-  "refreshed": 337,
-  "from_cache": 3502,
+  "refreshed": 558,
+  "from_cache": 3281,
   "expired": 0
  },
- "audit_seconds": 33.9
+ "audit_seconds": 54.6
 }
