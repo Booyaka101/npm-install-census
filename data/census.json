@@ -313,7 +313,7 @@
   },
   {
    "name": "redis-memory-server",
-   "version": "0.18.1",
+   "version": "0.18.2",
    "risk": "HIGH",
    "downloads": 297209,
    "rows": [
@@ -733,15 +733,15 @@
    ]
   }
  ],
- "generated_utc": "2026-12-25T05:02:14Z",
+ "generated_utc": "2026-12-26T05:02:31Z",
  "corpus_candidates": 5547,
  "requested": 3839,
  "resolved": 3839,
  "coverage": 1.0,
  "resolution": {
-  "refreshed": 330,
-  "from_cache": 3509,
+  "refreshed": 366,
+  "from_cache": 3473,
   "expired": 0
  },
- "audit_seconds": 30.8
+ "audit_seconds": 59.4
 }
