@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T05:02:03Z",
- "candidates": 5547,
+ "generated": "2026-12-27T05:02:08Z",
+ "candidates": 5588,
  "method": "npm search keyword sweep nominates; npm downloads API ranks by real weekly downloads",
  "packages": [
   {
@@ -1146,6 +1146,10 @@
   {
    "name": "denque",
    "downloads": 33716419
+  },
+  {
+   "name": "tunnel",
+   "downloads": 33648163
   },
   {
    "name": "secure-json-parse",
@@ -3308,6 +3312,10 @@
    "downloads": 3854503
   },
   {
+   "name": "@streamparser/json",
+   "downloads": 3850569
+  },
+  {
    "name": "css-box-shadow",
    "downloads": 3845659
   },
@@ -4236,6 +4244,10 @@
    "downloads": 1975496
   },
   {
+   "name": "@lingui/babel-plugin-extract-messages",
+   "downloads": 1960186
+  },
+  {
    "name": "@js-temporal/polyfill",
    "downloads": 1948653
   },
@@ -4670,6 +4682,10 @@
   {
    "name": "websocket",
    "downloads": 1428638
+  },
+  {
+   "name": "@scalar/markdown",
+   "downloads": 1427315
   },
   {
    "name": "turbo-ignore",
@@ -5204,6 +5220,10 @@
    "downloads": 1006741
   },
   {
+   "name": "@bytebase/dbhub",
+   "downloads": 1006544
+  },
+  {
    "name": "typescript-tuple",
    "downloads": 1003754
   },
@@ -5700,6 +5720,10 @@
    "downloads": 753955
   },
   {
+   "name": "@sveltejs/adapter-server",
+   "downloads": 753596
+  },
+  {
    "name": "tree-sitter-typescript",
    "downloads": 750247
   },
@@ -6046,6 +6070,10 @@
   {
    "name": "vite-bundle-analyzer",
    "downloads": 608945
+  },
+  {
+   "name": "iso-datestring-validator",
+   "downloads": 608375
   },
   {
    "name": "level",
@@ -6434,6 +6462,10 @@
   {
    "name": "ejs-loader",
    "downloads": 489910
+  },
+  {
+   "name": "@total-typescript/shoehorn",
+   "downloads": 487933
   },
   {
    "name": "@griffel/style-types",
@@ -7576,6 +7608,10 @@
    "downloads": 268449
   },
   {
+   "name": "@superfunctions/http",
+   "downloads": 268396
+  },
+  {
    "name": "package-config",
    "downloads": 268158
   },
@@ -7646,6 +7682,10 @@
   {
    "name": "@likashefqet/react-native-image-zoom",
    "downloads": 260539
+  },
+  {
+   "name": "@google-cloud/spanner-api",
+   "downloads": 258609
   },
   {
    "name": "cache-manager-redis-store",
@@ -8122,6 +8162,10 @@
   {
    "name": "@next/swc-wasm-nodejs",
    "downloads": 198502
+  },
+  {
+   "name": "@mergifyio/ci-core",
+   "downloads": 197592
   },
   {
    "name": "@metamask/multichain-api-client",
@@ -9052,6 +9096,10 @@
    "downloads": 122746
   },
   {
+   "name": "rollup-plugin-copy-assets",
+   "downloads": 121960
+  },
+  {
    "name": "rxdb",
    "downloads": 121926
   },
@@ -9772,6 +9820,10 @@
    "downloads": 89014
   },
   {
+   "name": "@esgettext/runtime",
+   "downloads": 88720
+  },
+  {
    "name": "@heliofi/deposit-react",
    "downloads": 88485
   },
@@ -10060,6 +10112,10 @@
    "downloads": 77694
   },
   {
+   "name": "@graphql-mesh/cache-redis",
+   "downloads": 77642
+  },
+  {
    "name": "eslint-config-xo-react",
    "downloads": 77068
   },
@@ -10142,6 +10198,10 @@
   {
    "name": "svelte-loader",
    "downloads": 73171
+  },
+  {
+   "name": "@iobroker/db-objects-jsonl",
+   "downloads": 72636
   },
   {
    "name": "@wordpress/theme-build-tools",
@@ -10358,6 +10418,10 @@
   {
    "name": "markdown-it-table",
    "downloads": 65379
+  },
+  {
+   "name": "@graphql-mesh/store",
+   "downloads": 65341
   },
   {
    "name": "async.util.keys",
@@ -11056,6 +11120,10 @@
    "downloads": 47229
   },
   {
+   "name": "@zukhruf/database",
+   "downloads": 47045
+  },
+  {
    "name": "playwright-test-coverage",
    "downloads": 46802
   },
@@ -11260,6 +11328,10 @@
    "downloads": 41622
   },
   {
+   "name": "@github/arianotify-polyfill",
+   "downloads": 41549
+  },
+  {
    "name": "koa-static-cache",
    "downloads": 41156
   },
@@ -11404,6 +11476,10 @@
    "downloads": 38416
   },
   {
+   "name": "@xmcp-dev/compiler",
+   "downloads": 38389
+  },
+  {
    "name": "lint",
    "downloads": 38274
   },
@@ -11508,6 +11584,10 @@
    "downloads": 35593
   },
   {
+   "name": "node-red-node-ui-table",
+   "downloads": 35591
+  },
+  {
    "name": "csv-to-pg",
    "downloads": 35395
   },
@@ -11554,6 +11634,10 @@
   {
    "name": "iced-runtime-3",
    "downloads": 34813
+  },
+  {
+   "name": "@swc-next/core",
+   "downloads": 34798
   },
   {
    "name": "vite-plugin-markdown",
@@ -11964,6 +12048,10 @@
    "downloads": 26498
   },
   {
+   "name": "@graphql-mesh/graphql",
+   "downloads": 26469
+  },
+  {
    "name": "remix-auth-totp",
    "downloads": 26141
   },
@@ -12018,6 +12106,10 @@
   {
    "name": "@stacksjs/pagination",
    "downloads": 25121
+  },
+  {
+   "name": "nano-date",
+   "downloads": 24940
   },
   {
    "name": "form-request-submit-polyfill",
@@ -12142,6 +12234,10 @@
   {
    "name": "@rnx-kit/metro-serializer-esbuild",
    "downloads": 23126
+  },
+  {
+   "name": "@cosmicdrift/kumiko-framework",
+   "downloads": 23049
   },
   {
    "name": "raml-xml-validation",
@@ -12468,6 +12564,10 @@
    "downloads": 18617
   },
   {
+   "name": "expo-better-auth-passkey",
+   "downloads": 18546
+  },
+  {
    "name": "esbuild-plugin-raw",
    "downloads": 18279
   },
@@ -12496,12 +12596,20 @@
    "downloads": 17892
   },
   {
+   "name": "@motherload/yaml",
+   "downloads": 17847
+  },
+  {
    "name": "vue-async-computed",
    "downloads": 17788
   },
   {
    "name": "rc-queue-anim",
    "downloads": 17678
+  },
+  {
+   "name": "@sdxc/crypto",
+   "downloads": 17638
   },
   {
    "name": "@mastra/auth-google",
@@ -12602,6 +12710,10 @@
   {
    "name": "@discord/intl-message-database-linux-x64-gnu",
    "downloads": 16824
+  },
+  {
+   "name": "@swc-next/parser-binding-linux-riscv64-musl",
+   "downloads": 16787
   },
   {
    "name": "arib-b25-stream-test",
@@ -12872,6 +12984,10 @@
    "downloads": 13190
   },
   {
+   "name": "@burdenoff/microfe-auth",
+   "downloads": 13177
+  },
+  {
    "name": "@inversifyjs/logger",
    "downloads": 13147
   },
@@ -13082,6 +13198,10 @@
   {
    "name": "feathers-sequelize",
    "downloads": 11285
+  },
+  {
+   "name": "node-red-contrib-home-assistant-websocket",
+   "downloads": 11239
   },
   {
    "name": "promise-mock",
@@ -13578,6 +13698,10 @@
   {
    "name": "@pikku/better-auth",
    "downloads": 7694
+  },
+  {
+   "name": "esbuild-plugin-compress",
+   "downloads": 7596
   },
   {
    "name": "fastify-queue",
@@ -14268,6 +14392,10 @@
    "downloads": 3533
   },
   {
+   "name": "crypto-wallet-mcp",
+   "downloads": 3483
+  },
+  {
    "name": "tplink-smarthome-crypto",
    "downloads": 3456
   },
@@ -14281,6 +14409,10 @@
   },
   {
    "name": "@gjsify/websocket",
+   "downloads": 3430
+  },
+  {
+   "name": "@nolanle/rn-crypto-wallet",
    "downloads": 3430
   },
   {
@@ -14538,6 +14670,10 @@
   {
    "name": "linkgress-orm",
    "downloads": 2294
+  },
+  {
+   "name": "@touchtech/web-auth",
+   "downloads": 2252
   },
   {
    "name": "@vuepress/bundler-webpack",
@@ -15096,6 +15232,10 @@
    "downloads": 745
   },
   {
+   "name": "@transferwise/neptune-validation",
+   "downloads": 741
+  },
+  {
    "name": "@plumeria/swc-jest",
    "downloads": 721
   },
@@ -15138,6 +15278,10 @@
   {
    "name": "ck-orm",
    "downloads": 615
+  },
+  {
+   "name": "@avanda/orm",
+   "downloads": 587
   },
   {
    "name": "@decaf-ts/crypto",
@@ -15188,6 +15332,10 @@
    "downloads": 413
   },
   {
+   "name": "orm-timestamps",
+   "downloads": 371
+  },
+  {
    "name": "database",
    "downloads": 353
   },
@@ -15206,6 +15354,10 @@
   {
    "name": "@axiljs/orm",
    "downloads": 324
+  },
+  {
+   "name": "@spinajs/orm-lowdb",
+   "downloads": 319
   },
   {
    "name": "@types/mongodb-queue",
@@ -15244,6 +15396,10 @@
    "downloads": 222
   },
   {
+   "name": "@contember/database-tester",
+   "downloads": 220
+  },
+  {
    "name": "@swc/plugin-swc-confidential",
    "downloads": 216
   },
@@ -15262,6 +15418,10 @@
   {
    "name": "@globalart/nestjs-logger",
    "downloads": 173
+  },
+  {
+   "name": "@varius.io/framework",
+   "downloads": 150
   },
   {
    "name": "sussy-util",
@@ -15337,6 +15497,10 @@
   },
   {
    "name": "@damatjs/orm-core",
+   "downloads": 30
+  },
+  {
+   "name": "mobiletto-orm",
    "downloads": 30
   },
   {
