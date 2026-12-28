@@ -230,7 +230,7 @@
   },
   {
    "name": "oracledb",
-   "version": "26.1.0",
+   "version": "26.2.0",
    "risk": "SAFE",
    "downloads": 806345,
    "rows": [
@@ -278,7 +278,7 @@
   },
   {
    "name": "stream-chat",
-   "version": "10.7.0",
+   "version": "10.9.0",
    "risk": "SAFE",
    "downloads": 496189,
    "rows": [
@@ -726,15 +726,15 @@
    ]
   }
  ],
- "generated_utc": "2026-12-27T05:03:20Z",
+ "generated_utc": "2026-12-28T05:03:01Z",
  "corpus_candidates": 5588,
  "requested": 3880,
  "resolved": 3880,
  "coverage": 1.0,
  "resolution": {
-  "refreshed": 498,
-  "from_cache": 3382,
+  "refreshed": 698,
+  "from_cache": 3182,
   "expired": 0
  },
- "audit_seconds": 55.6
+ "audit_seconds": 68.4
 }
