@@ -28,7 +28,7 @@ npm v12 flipped install scripts off by default. You now approve them one by one 
 <!-- auto:headline -->
 > **37 of 3,880** packages in the current sample run an install script. **26** score HIGH. The most-installed one is `esbuild` at 255.5M downloads a week.
 >
-> <sub>Rebuilt 2026-12-28.</sub>
+> <sub>Rebuilt 2026-12-29.</sub>
 <!-- /auto:headline -->
 
 <picture>
