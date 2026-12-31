@@ -65,6 +65,10 @@ That flatness is the result. There is no long tail where install scripts suddenl
 Scripted does not mean risky. Of the 37 scripted packages, 26 HIGH, 1 MEDIUM, 3 LOW, 7 SAFE. Across the whole sample the signal classes break down as: `exec` 69, `fs` 24, `net` 20, `env` 17, `bin` 7, `gyp` 4, `exec-local` 2, `obf` 1.
 <!-- /auto:mix -->
 
+<!-- auto:changes -->
+Since 2026-09-22, packages already in the sample recorded 0 script additions, 2 removals (`unrs-resolver`, `@sentry/cli`), and 1 command edit (`@pulumi/docker-build`) (11 scripted packages entered the corpus for the first time; see [`data/changes.json`](data/changes.json)).
+<!-- /auto:changes -->
+
 Three worth singling out, further down the list:
 
 - **`oracledb`** (806K/week) base64-decodes during its install script.

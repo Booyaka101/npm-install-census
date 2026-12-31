@@ -24,6 +24,8 @@ UA = {"User-Agent": "npm-script-census (github.com/Booyaka101)"}
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 CACHE = DATA / "resolved.json"
+CENSUS = DATA / "census.json"
+CHANGES = DATA / "changes.json"
 
 # Resolving every package on every run means thousands of unauthenticated
 # requests from one runner IP, which the registry throttles hard enough to drop
@@ -81,13 +83,18 @@ def _now() -> float:
     return time.time()
 
 
-def _load_cache() -> dict[str, dict]:
-    if not CACHE.exists():
+def _load_json(path: Path) -> dict:
+    if not path.exists():
         return {}
     try:
-        return json.loads(CACHE.read_text(encoding="utf-8")).get("entries", {})
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
     except (json.JSONDecodeError, OSError):
-        return {}  # a corrupt cache is a slow run, not a wrong answer
+        return {}  # corrupt state is a slow run, not a wrong answer
+
+
+def _load_cache() -> dict[str, dict]:
+    return _load_json(CACHE).get("entries", {})
 
 
 def _save_cache(entries: dict[str, dict]) -> None:
@@ -364,6 +371,120 @@ def _mix_line(summary: dict) -> str:
     )
 
 
+def _row_sigs(rows: list[dict]) -> tuple[tuple[str, str], ...]:
+    return tuple(sorted((r.get("script") or "", r.get("command") or "") for r in rows))
+
+
+def diff_scripts(
+    prev_census: dict,
+    prev_versions: dict[str, str | None],
+    results: list[dict],
+    day: str,
+) -> tuple[list[dict], int]:
+    """Compare current audit results against the previous snapshot.
+
+    Only records release-to-release changes (version changed and current
+    audit succeeded) so corpus growth, transient errors, and scanner updates
+    on the same version do not inflate churn counts.
+    """
+    if not prev_census.get("scripted") and not prev_versions:
+        return [], 0
+    prev_scripted = {p["name"]: p for p in prev_census.get("scripted", [])}
+    events: list[dict] = []
+    new_to_corpus = 0
+
+    for r in sorted(results, key=lambda item: item["name"]):
+        name = r["name"]
+        if r.get("risk") == "ERROR":
+            continue
+        cur_ver = r.get("version")
+        cur_rows = r.get("rows") or []
+        prev_entry = prev_scripted.get(name)
+        prev_ver = prev_entry.get("version") if prev_entry else prev_versions.get(name)
+
+        if prev_entry is None and name not in prev_versions:
+            if cur_rows:
+                new_to_corpus += 1
+            continue
+        if prev_ver is None or prev_ver == cur_ver:
+            continue
+
+        if prev_entry is None and cur_rows:
+            kind, script_rows = "added", cur_rows
+        elif prev_entry is not None and not cur_rows:
+            kind, script_rows = "dropped", prev_entry.get("rows") or []
+        elif prev_entry is not None and _row_sigs(prev_entry.get("rows") or []) != _row_sigs(cur_rows):
+            kind, script_rows = "edited", cur_rows
+        else:
+            continue
+        events.append({
+            "date": day,
+            "kind": kind,
+            "name": name,
+            "from": prev_ver,
+            "to": cur_ver,
+            "scripts": sorted({row["script"] for row in script_rows if row.get("script")}),
+        })
+    return events, new_to_corpus
+
+
+def update_changes(
+    prev_ledger: dict,
+    events: list[dict],
+    new_to_corpus: int,
+    now_utc: str,
+) -> dict:
+    """Append unseen release-to-release script events to the churn ledger."""
+    existing = list(prev_ledger.get("events", []))
+    seen = {(e["date"], e["kind"], e["name"], e.get("from"), e.get("to")) for e in existing}
+    for e in events:
+        key = (e["date"], e["kind"], e["name"], e.get("from"), e.get("to"))
+        if key not in seen:
+            existing.append(e)
+            seen.add(key)
+    counts = {"added": 0, "dropped": 0, "edited": 0}
+    for e in existing:
+        kind = e.get("kind")
+        if kind in counts:
+            counts[kind] += 1
+    prev_new = int(prev_ledger.get("counts", {}).get("new_to_corpus", 0))
+    counts["new_to_corpus"] = prev_new + new_to_corpus
+    return {
+        "since": prev_ledger.get("since") or now_utc[:10],
+        "updated_utc": now_utc,
+        "counts": counts,
+        "events": existing,
+    }
+
+
+def _changes_line(ledger: dict) -> str:
+    if not ledger:
+        return ""
+    since = ledger.get("since", "")
+    counts = ledger.get("counts") or {}
+    events = ledger.get("events") or []
+
+    def fmt(kind: str, singular: str, plural: str) -> str:
+        n = counts.get(kind, 0)
+        label = singular if n == 1 else plural
+        names = [e["name"] for e in events if e.get("kind") == kind]
+        if 0 < len(names) <= 5:
+            listed = ", ".join(f"`{name}`" for name in names)
+            return f"{n} {label} ({listed})"
+        return f"{n} {label}"
+
+    new_n = counts.get("new_to_corpus", 0)
+    new_label = "scripted package" if new_n == 1 else "scripted packages"
+    return (
+        f"Since {since}, packages already in the sample recorded "
+        f"{fmt('added', 'script addition', 'script additions')}, "
+        f"{fmt('dropped', 'removal', 'removals')}, and "
+        f"{fmt('edited', 'command edit', 'command edits')} "
+        f"({new_n} {new_label} entered the corpus for the first time; "
+        "see [`data/changes.json`](data/changes.json))."
+    )
+
+
 def _sample_line(summary: dict) -> str:
     floor = summary["cuts"][-1]["floor"] if summary.get("cuts") else 0
     return (
@@ -383,7 +504,7 @@ def _scoped_line(summary: dict) -> str:
     )
 
 
-def write_readme(summary: dict) -> None:
+def write_readme(summary: dict, ledger: dict | None = None) -> None:
     """Refresh every marker block, so no figure in the README is hand-maintained.
 
     These tables were typed once and were several runs out of date before anyone
@@ -417,6 +538,8 @@ def write_readme(summary: dict) -> None:
         ("scoped", _scoped_line(summary)),
     ):
         text = _block(text, name, body)
+    if ledger:
+        text = _block(text, "changes", _changes_line(ledger))
     readme.write_text(text, encoding="utf-8")
 
 
@@ -426,6 +549,10 @@ def main() -> int:
     limit = int(sys.argv[1]) if len(sys.argv) > 1 else len(packages)
     packages = packages[:limit]
     downloads = {p["name"]: p["downloads"] for p in packages}
+
+    prev_census = _load_json(CENSUS)
+    prev_versions = {n: e.get("version") for n, e in _load_cache().items()}
+    prev_ledger = _load_json(CHANGES)
 
     work = ROOT / ".run"
     work.mkdir(exist_ok=True)
@@ -462,8 +589,12 @@ def main() -> int:
 
     body = proc.stdout[proc.stdout.index("{") :]
     data = json.loads(body)
-    summary = summarise(data.get("results", []), downloads)
-    summary["generated_utc"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    results = data.get("results", [])
+    now_utc = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    events, new_to_corpus = diff_scripts(prev_census, prev_versions, results, now_utc[:10])
+    ledger = update_changes(prev_ledger, events, new_to_corpus, now_utc)
+    summary = summarise(results, downloads)
+    summary["generated_utc"] = now_utc
     summary["corpus_candidates"] = corpus.get("candidates")
     summary["requested"] = len(packages)
     summary["resolved"] = resolved
@@ -471,9 +602,11 @@ def main() -> int:
     # How much of the sample is live versus reused, so a reader can tell.
     summary["resolution"] = resolve_stats
     summary["audit_seconds"] = round(elapsed, 1)
+    summary["changes"] = {"since": ledger["since"], **ledger["counts"]}
 
-    (DATA / "census.json").write_text(json.dumps(summary, indent=1), encoding="utf-8")
-    write_readme(summary)
+    CHANGES.write_text(json.dumps(ledger, indent=1), encoding="utf-8")
+    CENSUS.write_text(json.dumps(summary, indent=1), encoding="utf-8")
+    write_readme(summary, ledger)
     print(json.dumps({k: v for k, v in summary.items() if k != "scripted"}, indent=1))
     print(f"audit took {elapsed:.0f}s for {summary['total']} packages")
     return 0
