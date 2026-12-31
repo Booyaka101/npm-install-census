@@ -26,7 +26,7 @@
 npm v12 flipped install scripts off by default. You now approve them one by one via `allowScripts`. Nobody had published what that approval queue actually looks like across the ecosystem, so this measures it daily. Every number here is produced by [npm-script-lens](https://github.com/Booyaka101/npm-script-lens) run unmodified against packages pulled from the public registry. Raw output lives in [`data/census.json`](data/census.json), and the searchable queue is on the **[live dashboard](https://booyaka101.github.io/npm-install-census/)**.
 
 <!-- auto:headline -->
-> **37 of 3,880** packages in the current sample run an install script. **26** score HIGH. The most-installed one is `esbuild` at 255.5M downloads a week.
+> **37 of 3,879** packages in the current sample run an install script. **26** score HIGH. The most-installed one is `esbuild` at 255.5M downloads a week.
 >
 > <sub>Rebuilt 2026-12-31.</sub>
 <!-- /auto:headline -->
@@ -54,7 +54,7 @@ Install scripts are rare, and they are roughly as rare at the top of the ecosyst
 | Top 500 | 12.1M/week | 2 (0.40%) | 2 |
 | Top 1,000 | 2.4M/week | 4 (0.40%) | 3 |
 | Top 2,000 | 217.8K/week | 16 (0.80%) | 10 |
-| Full sample (3,880) | 4/week | 37 (0.95%) | 27 |
+| Full sample (3,879) | 4/week | 37 (0.95%) | 27 |
 <!-- /auto:cuts -->
 
 That flatness is the result. There is no long tail where install scripts suddenly proliferate, and no clean gradient by popularity. It sits near 1% wherever you cut it. The packages that do run scripts are overwhelmingly native or binary-distribution tooling: prebuilt binary fetchers, node-gyp builds, and tree-sitter grammars.
@@ -203,12 +203,12 @@ Every run records `requested`, `resolved`, `coverage`, `resolution` (refreshed v
 <summary><strong>What this is not (scope and limits)</strong></summary>
 
 <!-- auto:sample -->
-- **Not "the top 3,880 packages on npm."** npm has no top-N endpoint. This is a keyword-nominated sample ranked by real downloads, and the tail runs down to 4 downloads a week. Slices are reported with their download floor so you can see what each one covers.
+- **Not "the top 3,879 packages on npm."** npm has no top-N endpoint. This is a keyword-nominated sample ranked by real downloads, and the tail runs down to 4 downloads a week. Slices are reported with their download floor so you can see what each one covers.
 <!-- /auto:sample -->
 - **Not a malware scan.** It reports capability, not intent. `--no-trust` is set, so no OSV lookups.
 - **Never silently truncated.** The first CI run resolved only 705 of 3,077 packages because the registry rate-limited the runner and the failures were swallowed, publishing a 705-package sample as if it were the whole thing. Resolution now retries with backoff, and the run aborts rather than publishing if it covers less than 95% of the corpus. `data/census.json` records `requested`, `resolved` and `coverage` on every run.
 <!-- auto:scoped -->
-- **Not exhaustive on scoped packages.** 1,179 of 3,880 are scoped. The nomination sweep under-samples them relative to their real share of the registry.
+- **Not exhaustive on scoped packages.** 1,178 of 3,879 are scoped. The nomination sweep under-samples them relative to their real share of the registry.
 <!-- /auto:scoped -->
 
 The first version of this census excluded scoped packages entirely, and reported that the biggest scripted package was `bufferutil` at 6.8M downloads. Adding scoped packages surfaced `esbuild` at 255M and `@swc/core` at 40M. A corpus that structurally omits `@`-scoped packages is not measuring npm.
