@@ -1,0 +1,42 @@
+{
+ "since": "2026-09-22",
+ "updated_utc": "2026-12-31T05:02:26Z",
+ "counts": {
+  "added": 0,
+  "dropped": 2,
+  "edited": 1,
+  "new_to_corpus": 11
+ },
+ "events": [
+  {
+   "date": "2026-10-30",
+   "kind": "edited",
+   "name": "@pulumi/docker-build",
+   "from": "0.0.22",
+   "to": "0.0.23",
+   "scripts": [
+    "install"
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "dropped",
+   "name": "unrs-resolver",
+   "from": "1.12.2",
+   "to": "1.13.0",
+   "scripts": [
+    "postinstall"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "dropped",
+   "name": "@sentry/cli",
+   "from": "3.8.2",
+   "to": "4.6.0",
+   "scripts": [
+    "postinstall"
+   ]
+  }
+ ]
+}
